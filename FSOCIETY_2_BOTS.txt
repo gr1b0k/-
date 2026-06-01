@@ -1,0 +1,8 @@
+FSociety Seller (Free) — бесплатная часть
+==========================================
+
+• Свой Telegram-бот у каждого (@BotFather)
+• Запуск: FSociety-Free.setup.bat → FSociety-Free.start.bat
+• Платный радар (FSociety Pro) — отдельно, позже
+
+Не используйте чужой бот и не отдавайте golden_key.

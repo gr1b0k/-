@@ -1,0 +1,13 @@
+FSociety Seller (Free) — порядок запуска
+======================================
+
+1. FSociety-Free.setup.bat
+   Мастер в чёрном окне: golden_key, бот @BotFather, пароль, прокси.
+
+2. FSociety-Free.start.bat
+   Рабочий запуск бота.
+
+3. Telegram → ваш бот → /start
+   При первом входе введите пароль, который задали в setup.
+
+Не используйте старый Setup.bat без мастера — только FSociety-Free.setup.bat
